@@ -70,13 +70,16 @@ const chyinan = {
 
 ### 🤖 AI & Machine Learning
 - **[Kokoro-Engine](https://github.com/chyinan/Kokoro-Engine)** - Cross-platform virtual character immersive interaction engine with Live2D, LLM, TTS & STT (TypeScript/React/Tauri/PixiJS)
+- **[Polis](https://github.com/chyinan/Polis)** - A runtime and workbench for managing teams of AI agents, assigning tasks, and tracking results across sessions (Go/PostgreSQL/React)
 - **[WisePick](https://github.com/chyinan/WisePick)** - AI-powered intelligent shopping recommendation app (Dart)
 - **[AegisRAG](https://github.com/chyinan/AegisRAG)** - A high-performance RAG framework featuring hybrid retrieval, reranking, knowledge graph integration, and fully customizable retrieval pipelines (Python/Next.JS/React/TypeScript）
 - **[EasyLora](https://github.com/chyinan/EasyLora)** - LoRA training and annotation tool (TypeScript/React/Python)
 - **[AetherFlow](https://github.com/chyinan/AetherFlow)** - A cloud-native AI workflow platform built with Spring Cloud, enabling visual DAG orchestration, distributed task execution, and multimodal AI automation (Java/Vue/Spring Boot)
 
 ### 🎵 Music & Media
+- **[JOCForge](https://github.com/chyinan/JOCForge)** - An independent Rust encoder that converts ADM BWF or multichannel PCM to E-AC-3 JOC with direct control over object metadata and bitstream layout
 - **[OpenJOC](https://github.com/chyinan/OpenJOC)** - An independent open-source E-AC-3 JOC spatial audio decoder built from scratch in Rust, decoding object-based Dolby Atmos audio without proprietary Dolby SDKs
+- **[OpenJOC-Browser](https://github.com/chyinan/OpenJOC-Browser)** - A Chrome and Edge extension that decodes E-AC-3 JOC tracks on Bilibili for stereo or binaural playback (WebAssembly/Web Audio)
 - **[uvr-headless-runner](https://github.com/chyinan/uvr-headless-runner)** - Production-ready UVR5 CLI & Docker image for SOTA audio separation (Python)
 - **[Internal-Recorder](https://github.com/chyinan/Internal-Recorder)** - Simple, intuitive, high-quality Windows audio internal recording tool (Flutter/C++/WASAPI)
 - **[Soundscape](https://github.com/chyinan/Soundscape)** - Beautiful immersive music player (JavaScript/Tauri)
